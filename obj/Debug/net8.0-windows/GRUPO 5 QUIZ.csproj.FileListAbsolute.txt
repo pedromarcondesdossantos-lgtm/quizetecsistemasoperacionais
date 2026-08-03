@@ -1,0 +1,138 @@
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.exe
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.deps.json
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.runtimeconfig.json
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Form1.resources
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta1.resources
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta2.resources
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta3.resources
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta4.resources
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta5.resources
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Properties.Resources.resources
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.resultado.resources
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.GenerateResource.cache
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfoInputs.cache
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfo.cs
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.CoreCompileInputs.cache
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\refint\GRUPO 5 QUIZ.dll
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.genruntimeconfig.cache
+C:\Users\Alunos - Note8-L1\Desktop\PC 1 quiz Matheus, Inácio e Pedro\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\ref\GRUPO 5 QUIZ.dll
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.exe
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.deps.json
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.runtimeconfig.json
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Form1.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta1.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta2.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta3.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta4.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta5.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Properties.Resources.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.resultado.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.GenerateResource.cache
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfoInputs.cache
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfo.cs
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.CoreCompileInputs.cache
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\refint\GRUPO 5 QUIZ.dll
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.genruntimeconfig.cache
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ\obj\Debug\net8.0-windows\ref\GRUPO 5 QUIZ.dll
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.exe
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.deps.json
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.runtimeconfig.json
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Form1.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta1.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta2.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta3.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta4.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta5.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Properties.Resources.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.resultado.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.GenerateResource.cache
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfoInputs.cache
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfo.cs
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.CoreCompileInputs.cache
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\refint\GRUPO 5 QUIZ.dll
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.genruntimeconfig.cache
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ - Copia\obj\Debug\net8.0-windows\ref\GRUPO 5 QUIZ.dll
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.exe
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.deps.json
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.runtimeconfig.json
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Form1.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta1.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta2.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta3.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta4.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta5.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Properties.Resources.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.resultado.resources
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.GenerateResource.cache
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfoInputs.cache
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfo.cs
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.CoreCompileInputs.cache
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\refint\GRUPO 5 QUIZ.dll
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.genruntimeconfig.cache
+C:\Users\Note2_Lab2\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\ref\GRUPO 5 QUIZ.dll
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.exe
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.deps.json
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.runtimeconfig.json
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Form1.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta1.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta2.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta3.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta4.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta5.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Properties.Resources.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.resultado.resources
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.GenerateResource.cache
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfoInputs.cache
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfo.cs
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.CoreCompileInputs.cache
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\refint\GRUPO 5 QUIZ.dll
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.genruntimeconfig.cache
+C:\Users\Andrea\OneDrive\Desktop\GRUPO 5 QUIZ FINAL\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\ref\GRUPO 5 QUIZ.dll
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.exe
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.deps.json
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.runtimeconfig.json
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\bin\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Form1.resources
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta1.resources
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta2.resources
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta3.resources
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta4.resources
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.pergunta5.resources
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.Properties.Resources.resources
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO_5_QUIZ.resultado.resources
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.GenerateResource.cache
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.AssemblyInfo.cs
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.dll
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\refint\GRUPO 5 QUIZ.dll
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.pdb
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\GRUPO 5 QUIZ.genruntimeconfig.cache
+C:\Users\User\Desktop\GRUPO 5 QUIZ DEFINITIVO\obj\Debug\net8.0-windows\ref\GRUPO 5 QUIZ.dll
